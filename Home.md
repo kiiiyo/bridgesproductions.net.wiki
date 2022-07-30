@@ -11,7 +11,8 @@ Welcome to the bridgesproductions.net wiki!
 - https://www.vantajs.com/
 
 ### Dev Tools
-- classnames-template-literals
+
+- [tailwindcss-classnames](https://www.npmjs.com/package/tailwindcss-classnames)
 
 
 ## Sample
